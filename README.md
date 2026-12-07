@@ -1,6 +1,6 @@
 # MichiCafé & Refugio
 
-MichiCafé es una página web ficticia para una cafetería de especialidad que funciona al mismo tiempo como refugio para gatos. Este proyecto fue desarrollado como entrega final para el curso de Front-End.
+MichiCafé es una página web ficticia para una cafetería de especialidad que funciona al mismo tiempo como refugio para gatos. Este proyecto fue desarrollado como entrega final para el curso de Front-End de Talento Tech.
 
 ## Características
 - Catálogo dinámico de productos de la cafetería consumido desde una API REST con `fetch`
