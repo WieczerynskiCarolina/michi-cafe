@@ -1,6 +1,4 @@
-// ==========================================
-// 1. REFERENCIAS AL DOM Y ESTADO INICIAL
-// ==========================================
+
 const productosContainer = document.getElementById('productos-container');
 const contadorCarrito = document.getElementById('contador-carrito');
 const modalCarrito = document.getElementById('modal-carrito');
@@ -20,7 +18,6 @@ const STORAGE_KEY = 'michicafe_carrito';
 let productosDisponibles = [];
 let carrito = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
 
-// Especialidades originales de tu cafetería (usando tus imágenes locales)
 const especialidadesCasa = [
     {
         id: 'michi-1',
@@ -45,9 +42,7 @@ const especialidadesCasa = [
     }
 ];
 
-// ==========================================
-// 2. CONSUMO DE API REST (FETCH) Y RENDERIZADO
-// ==========================================
+
 async function cargarProductos() {
     try {
         const respuesta = await fetch('https://api.sampleapis.com/coffee/hot');
@@ -123,9 +118,7 @@ productosContainer.addEventListener('click', (e) => {
     agregarAlCarrito(idProducto);
 });
 
-// ==========================================
-// 3. LÓGICA DEL CARRITO + LOCALSTORAGE
-// ==========================================
+
 function guardarCarrito() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(carrito));
 }
@@ -267,9 +260,7 @@ btnFinalizarCompra.addEventListener('click', () => {
     mostrarToast('🎉 ¡Pedido confirmado! Te esperamos en MichiCafé');
 });
 
-// ==========================================
-// 4. VALIDACIÓN DE FORMULARIO Y ENVÍO FORMSPREE
-// ==========================================
+
 formContacto.addEventListener('submit', async (e) => {
     e.preventDefault();
     formFeedback.className = 'form-feedback';
@@ -319,9 +310,7 @@ function mostrarFeedbackFormulario(texto, tipo) {
     formFeedback.className = `form-feedback ${tipo}`;
 }
 
-// ==========================================
-// 5. UTILIDADES (TOAST Y BOTÓN SUBIR)
-// ==========================================
+
 let toastTimeout;
 function mostrarToast(mensaje) {
     toastEl.textContent = mensaje;
